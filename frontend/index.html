@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Distributed Student Information System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Student Information Manager</h1>
+
+    <!-- ✨ Distributed Database Badge -->
+    <div style="
+      background: #4b6cb7; 
+      background: linear-gradient(to right, #182848, #4b6cb7);
+      color: white; 
+      padding: 10px 20px; 
+      margin-bottom: 20px; 
+      display: inline-block; 
+      border-radius: 8px; 
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      font-size: 18px;
+      font-weight: bold;
+    ">
+      🔗 Powered by Distributed MongoDB Cluster
+    </div>
+
+    <form id="studentForm">
+      <input type="text" id="name" placeholder="Student Name" required>
+      <input type="text" id="reg" placeholder="Registration Number" required>
+      <input type="text" id="course" placeholder="Course" required>
+      <button type="submit">Add Student</button>
+    </form>
+
+    <h2>Registered Students</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Reg No</th>
+          <th>Course</th>
+        </tr>
+      </thead>
+      <tbody id="studentTable"></tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
